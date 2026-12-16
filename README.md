@@ -30,7 +30,7 @@
 - 🏢 Building ISP management software at **DelRio Internet**
 - 🇦🇷 Based in **Argentina** (UTC-3) — available for remote work
 - 🚀 Founder of [**Framura**](https://framura.com.ar) 🖼️
-- 🌱 Currently exploring **GCP Cloud Services** ☁️ and studying **DevOps**
+- 🌱 Currently exploring **CyberSecurity**
 - 🤖 I enjoy **automating tedious processes**
 - 🔐 **Ethical hacking** enthusiast 👾 — always tinkering with Kali Linux
 - 🏁 Huge **motorsports** fan — rally above everything
