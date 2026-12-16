@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Walter Montenegro
 
-**Full-Stack Developer** · Next.js · Python · FastAPI · DevOps Student
+**Full-Stack Developer** · Next.js · Python · FastAPI · Sec DEVOPS
 
 *Building scalable systems with clean code — passionate about cloud computing & cybersecurity.*
 
